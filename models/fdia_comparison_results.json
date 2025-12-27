@@ -1,0 +1,112 @@
+{
+  "Isolation Forest": {
+    "train_accuracy": 0.812,
+    "test_accuracy": 0.794,
+    "precision": 0.4835164835164835,
+    "recall": 0.44,
+    "f1_score": 0.4607329842931937,
+    "roc_auc": 0.674225,
+    "training_time": 0.3463296890258789,
+    "inference_time_ms": 0.11643648147583008
+  },
+  "Local Outlier Factor": {
+    "train_accuracy": 0.8225,
+    "test_accuracy": 0.788,
+    "precision": 0.46808510638297873,
+    "recall": 0.44,
+    "f1_score": 0.4536082474226804,
+    "roc_auc": 0.6680750000000001,
+    "training_time": 0.11339402198791504,
+    "inference_time_ms": 0.1790142059326172
+  },
+  "One-Class SVM": {
+    "train_accuracy": 0.8115,
+    "test_accuracy": 0.794,
+    "precision": 0.48314606741573035,
+    "recall": 0.43,
+    "f1_score": 0.455026455026455,
+    "roc_auc": 0.6698750000000001,
+    "training_time": 0.06429457664489746,
+    "inference_time_ms": 0.011844635009765625
+  },
+  "Elliptic Envelope": {
+    "train_accuracy": 0.8095,
+    "test_accuracy": 0.788,
+    "precision": 0.46808510638297873,
+    "recall": 0.44,
+    "f1_score": 0.4536082474226804,
+    "roc_auc": 0.6708999999999999,
+    "training_time": 0.8475964069366455,
+    "inference_time_ms": 0.0036764144897460938
+  },
+  "Random Forest": {
+    "train_accuracy": 1.0,
+    "test_accuracy": 0.88,
+    "precision": 0.9761904761904762,
+    "recall": 0.41,
+    "f1_score": 0.5774647887323944,
+    "roc_auc": 0.7352124999999999,
+    "training_time": 0.45046305656433105,
+    "inference_time_ms": 0.2859783172607422
+  },
+  "XGBoost": {
+    "train_accuracy": 0.9905,
+    "test_accuracy": 0.876,
+    "precision": 0.8958333333333334,
+    "recall": 0.43,
+    "f1_score": 0.581081081081081,
+    "roc_auc": 0.772,
+    "training_time": 0.14910292625427246,
+    "inference_time_ms": 0.007073879241943359
+  },
+  "SVM": {
+    "train_accuracy": 0.871,
+    "test_accuracy": 0.878,
+    "precision": 1.0,
+    "recall": 0.39,
+    "f1_score": 0.5611510791366906,
+    "roc_auc": 0.6689499999999999,
+    "training_time": 0.6547205448150635,
+    "inference_time_ms": 0.04070281982421875
+  },
+  "KNN": {
+    "train_accuracy": 0.8755,
+    "test_accuracy": 0.866,
+    "precision": 0.8367346938775511,
+    "recall": 0.41,
+    "f1_score": 0.5503355704697986,
+    "roc_auc": 0.7291624999999999,
+    "training_time": 0.20290064811706543,
+    "inference_time_ms": 0.2655220031738281
+  },
+  "Decision Tree": {
+    "train_accuracy": 0.8815,
+    "test_accuracy": 0.872,
+    "precision": 0.8913043478260869,
+    "recall": 0.41,
+    "f1_score": 0.5616438356164384,
+    "roc_auc": 0.691275,
+    "training_time": 0.01828742027282715,
+    "inference_time_ms": 0.0018787384033203125
+  },
+  "Gradient Boosting": {
+    "train_accuracy": 0.8845,
+    "test_accuracy": 0.87,
+    "precision": 0.8571428571428571,
+    "recall": 0.42,
+    "f1_score": 0.5637583892617449,
+    "roc_auc": 0.729875,
+    "training_time": 0.5903537273406982,
+    "inference_time_ms": 0.004985332489013672
+  },
+  "LightGBM": {
+    "train_accuracy": 0.972,
+    "test_accuracy": 0.876,
+    "precision": 0.8958333333333334,
+    "recall": 0.43,
+    "f1_score": 0.581081081081081,
+    "roc_auc": 0.749525,
+    "training_time": 0.20912575721740723,
+    "inference_time_ms": 0.01966238021850586
+  }
+}
